@@ -258,3 +258,110 @@ mentoring:
     country: br
     title: "Senior Career & Mental Health: How to Grow Technically Without Sacrificing Your Personal Life"
     url: https://thedevconf.com/tdc/2026/summit-sao-paulo/hub-mentorias
+
+# Translations for the blog's PT/ES toggle (README ignores this map).
+# Key = the EN text exactly as written above (title, note or profile label);
+# whitespace is normalized, so folded notes (>-) match too. A text with no
+# entry here stays EN on the blog in every language, and the blog's daily cron
+# reports it in ~/ghost/logs/sync-speaking.log. New talk = add its title here.
+# Editing an EN text above means moving its key here too.
+i18n:
+  # ---- titles ----
+  "Architecting an Application in the AI Era: Hybrid RAG, Trade-offs and Guardrails in Practice":
+    pt: "Arquitetando uma aplicação na era da IA: RAG híbrido, trade-offs e guardrails na prática"
+    es: "Arquitectando una aplicación en la era de la IA: RAG híbrido, trade-offs y guardrails en la práctica"
+  "Goodbye SOAP and JDK 11: Modernizing a 10-Year-Old System with AI, Fast and Safe":
+    pt: "Adeus SOAP e JDK 11: modernizando um sistema de 10 anos com IA, rápido e com segurança"
+    es: "Adiós SOAP y JDK 11: modernizando un sistema de 10 años con IA, rápido y seguro"
+  "Architecting Java Apps in the AI Era: Hybrid RAG, Trade-offs, and Guardrails in Practice":
+    pt: "Arquitetando apps Java na era da IA: RAG híbrido, trade-offs e guardrails na prática"
+    es: "Arquitectando apps Java en la era de la IA: RAG híbrido, trade-offs y guardrails en la práctica"
+  "The Cyborg Engineer: Amplified by AI, Becoming a One-Person Software Company":
+    pt: "O engenheiro ciborgue: amplificado pela IA, virando uma empresa de software de uma pessoa só"
+    es: "El ingeniero cyborg: amplificado por la IA, convertido en una empresa de software unipersonal"
+  "Your Code Isn't Enough: The International Market for Devs in 2026":
+    pt: "O mercado internacional para devs em 2026: Your Code Isn't Enough"
+    es: "Tu código no alcanza: el mercado internacional para devs en 2026"
+  "Secure and Efficient AI Applications: How to Shield Your Product Against Hallucinations and Attacks":
+    pt: "Aplicações de IA seguras e eficientes: como blindar seu produto contra alucinações e ataques"
+    es: "Aplicaciones de IA seguras y eficientes: cómo blindar tu producto contra alucinaciones y ataques"
+  "Building a Career Assistant: Real Java Apps with Hybrid RAG and Guardrails":
+    pt: "Construindo um assistente de carreira: apps Java reais com RAG híbrido e guardrails"
+    es: "Construyendo un asistente de carrera: apps Java reales con RAG híbrido y guardrails"
+  "Architecting a Java Application in the AI Era: Vector Memory, Hybrid RAG and Guardrails in Practice":
+    pt: "Arquitetando uma aplicação Java na era da IA: memória vetorial, RAG híbrido e guardrails na prática"
+    es: "Arquitectando una aplicación Java en la era de la IA: memoria vectorial, RAG híbrido y guardrails en la práctica"
+  "AI-Driven Recruiting: The Invisible War Between Candidate and Algorithm":
+    pt: "Recrutamento guiado por IA: a guerra invisível entre candidato e algoritmo"
+    es: "Reclutamiento guiado por IA: la guerra invisible entre candidato y algoritmo"
+  "Architecting a Java Application in the AI Era: Vector Search, Hybrid RAG and Guardrails in Practice":
+    pt: "Arquitetando uma aplicação Java na era da IA: busca vetorial, RAG híbrido e guardrails na prática"
+    es: "Arquitectando una aplicación Java en la era de la IA: búsqueda vectorial, RAG híbrido y guardrails en la práctica"
+  "Architecting an Intelligent and Secure Java Application in the AI Era: Hybrid RAG and Guardrails in Practice":
+    pt: "Arquitetando uma aplicação Java inteligente e segura na era da IA: RAG híbrido e guardrails na prática"
+    es: "Arquitectando una aplicación Java inteligente y segura en la era de la IA: RAG híbrido y guardrails en la práctica"
+  "Architecting a Java Application in the AI Era: Hybrid RAG, Trade-offs and Guardrails in Practice":
+    pt: "Arquitetando uma aplicação Java na era da IA: RAG híbrido, trade-offs e guardrails na prática"
+    es: "Arquitectando una aplicación Java en la era de la IA: RAG híbrido, trade-offs y guardrails en la práctica"
+  "Architecting a Java Application in the AI Era with RAG":
+    pt: "Arquitetando uma aplicação Java na era da IA com RAG"
+    es: "Arquitectando una aplicación Java en la era de la IA con RAG"
+  "PRs That Don't Look Vibe-coded: Spec-Driven and Harness in Practice":
+    pt: "PRs que não parecem vibe-coded: Spec-Driven e harness na prática"
+    es: "PRs que no parecen vibe-coded: Spec-Driven y harness en la práctica"
+  "Beyond Theory: Hybrid RAG, Vector Memory and Guardrails Applied to a Real Java Product":
+    pt: "Além da teoria: RAG híbrido, memória vetorial e guardrails aplicados a um produto Java real"
+    es: "Más allá de la teoría: RAG híbrido, memoria vectorial y guardrails aplicados a un producto Java real"
+  "How to Grow Technically Without Sacrificing Your Personal Life in the AI Era":
+    pt: "Como crescer tecnicamente sem sacrificar sua vida pessoal na era da IA"
+    es: "Cómo crecer técnicamente sin sacrificar tu vida personal en la era de la IA"
+  "Career and the International Market for Devs in 2026":
+    pt: "Carreira e o mercado internacional para devs em 2026"
+    es: "Carrera y el mercado internacional para devs en 2026"
+  "How to Ship Quality Code Written 100% by AI":
+    pt: "Como entregar código de qualidade escrito 100% por IA"
+    es: "Cómo entregar código de calidad escrito 100% por IA"
+  "Career Progression and the International Market for Devs and Tech Leads in 2026":
+    pt: "Progressão de carreira e o mercado internacional para devs e tech leads em 2026"
+    es: "Progresión de carrera y el mercado internacional para devs y tech leads en 2026"
+  "How to Progress in Your Career and Lead Technically Without Being Swallowed by the AI Era":
+    pt: "Como progredir na carreira e liderar tecnicamente sem ser engolido pela era da IA"
+    es: "Cómo progresar en tu carrera y liderar técnicamente sin que la era de la IA te devore"
+  "Senior Career & Mental Health: How to Grow Technically Without Sacrificing Your Personal Life":
+    pt: "Carreira sênior e saúde mental: como crescer tecnicamente sem sacrificar sua vida pessoal"
+    es: "Carrera senior y salud mental: cómo crecer técnicamente sin sacrificar tu vida personal"
+  # ---- notes ----
+  "2:00 to 2:55 PM Lima time (UTC-5), room Directorio 2.":
+    pt: "Das 14:00 às 14:55, horário de Lima (UTC-5), sala Directorio 2."
+    es: "De 14:00 a 14:55, hora de Lima (UTC-5), sala Directorio 2."
+  "12:00 to 12:55 PM Lima time (UTC-5), room Directorio 1.":
+    pt: "Das 12:00 às 12:55, horário de Lima (UTC-5), sala Directorio 1."
+    es: "De 12:00 a 12:55, hora de Lima (UTC-5), sala Directorio 1."
+  "Monthly session, online on Google Meet, 8:00 to 9:30 PM WAT (UTC+1).":
+    pt: "Sessão mensal, online no Google Meet, das 20:00 às 21:30 WAT (UTC+1)."
+    es: "Sesión mensual, online en Google Meet, de 20:00 a 21:30 WAT (UTC+1)."
+  "Original title (PT): O mercado internacional para devs em 2026: Your Code Isn't Enough.":
+    pt: "Título original da palestra, dada em português."
+    es: "Título original (PT): O mercado internacional para devs em 2026: Your Code Isn't Enough."
+  "Original title (PT): Aplicações de IA seguras e eficientes: como blindar seu produto contra alucinações e ataques.":
+    pt: "Título original da palestra, dada em português."
+    es: "Título original (PT): Aplicações de IA seguras e eficientes: como blindar seu produto contra alucinações e ataques."
+  "English version.":
+    pt: "Versão em inglês."
+    es: "Versión en inglés."
+  "Seniority isn't time served, it's how you decide, communicate and influence. What actually moves a dev between levels (mid, senior, tech lead, staff) and how to build a real path to a role abroad, no magic formula.":
+    pt: "Senioridade não é tempo de casa, é como você decide, comunica e influencia. O que de fato move um dev entre níveis (pleno, sênior, tech lead, staff) e como construir um caminho real para uma vaga no exterior, sem fórmula mágica."
+    es: "El seniority no es antigüedad, es cómo decides, comunicas e influyes. Lo que de verdad mueve a un dev entre niveles (semi senior, senior, tech lead, staff) y cómo construir un camino real hacia un puesto en el exterior, sin fórmulas mágicas."
+  "Harness engineering with Spec-Driven Development and Spec-Kit: guides, sensors, loops, gates and memory, so the PR review reads \"this doesn't look vibe-coded\".":
+    pt: "Harness engineering com Spec-Driven Development e Spec-Kit: guias, sensores, loops, gates e memória, pra que a revisão do PR diga \"isso não parece vibe-coded\"."
+    es: "Harness engineering con Spec-Driven Development y Spec-Kit: guías, sensores, loops, gates y memoria, para que la revisión del PR diga \"esto no parece vibe-coded\"."
+  # ---- profile labels ----
+  "Sessionize speaker profile":
+    pt: "Perfil de palestrante no Sessionize"
+    es: "Perfil de speaker en Sessionize"
+  "TDC speaker profile":
+    pt: "Perfil de palestrante no TDC"
+    es: "Perfil de speaker en TDC"
+  "DevConverge LATAM speaker profile":
+    pt: "Perfil de palestrante no DevConverge LATAM"
+    es: "Perfil de speaker en DevConverge LATAM"
