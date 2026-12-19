@@ -38,6 +38,24 @@ profiles:
 speaking:
   # Future dates show under "Next events" (README and /speaking/) and move to
   # the history by themselves the day after (daily Action + daily blog cron).
+  - date: 2027-01-21
+    event: JChampions Conference 2027
+    lang: en
+    country: global
+    title: "Conference volunteer"
+    url: https://jchampionsconf.com/
+    note: "Online, organized by the Java Champions. Four days: Jan 21, 22, 25 and 26, 9:00 to 17:00 EST."
+
+  - date: 2026-12-23
+    event: Tamilnadu JUG, Global Dev Wednesdays
+    lang: en
+    country: in
+    title: "Ask the Heap: Java Compact Object Headers"
+    format: live
+    with: Pradeep
+    url: https://luma.com/urursg6u
+    note: "As co-host. Online on the Tamilnadu JUG YouTube channel and LinkedIn, 9:00 to 10:00 PM IST (UTC+5:30)."
+
   - date: 2026-11-28
     event: JConf Peru 2026 (Lima)
     lang: en
@@ -267,6 +285,12 @@ mentoring:
 # Editing an EN text above means moving its key here too.
 i18n:
   # ---- titles ----
+  "Conference volunteer":
+    pt: "Voluntário na conferência"
+    es: "Voluntario en la conferencia"
+  "Ask the Heap: Java Compact Object Headers":
+    pt: "Ask the Heap: Compact Object Headers no Java"
+    es: "Ask the Heap: Compact Object Headers en Java"
   "Architecting an Application in the AI Era: Hybrid RAG, Trade-offs and Guardrails in Practice":
     pt: "Arquitetando uma aplicação na era da IA: RAG híbrido, trade-offs e guardrails na prática"
     es: "Arquitectando una aplicación en la era de la IA: RAG híbrido, trade-offs y guardrails en la práctica"
@@ -337,6 +361,12 @@ i18n:
   "12:00 to 12:55 PM Lima time (UTC-5), room Directorio 1.":
     pt: "Das 12:00 às 12:55, horário de Lima (UTC-5), sala Directorio 1."
     es: "De 12:00 a 12:55, hora de Lima (UTC-5), sala Directorio 1."
+  "Online, organized by the Java Champions. Four days: Jan 21, 22, 25 and 26, 9:00 to 17:00 EST.":
+    pt: "Online, organizada pelos Java Champions. Quatro dias: 21, 22, 25 e 26 de janeiro, das 9:00 às 17:00 EST."
+    es: "Online, organizada por los Java Champions. Cuatro días: 21, 22, 25 y 26 de enero, de 9:00 a 17:00 EST."
+  "As co-host. Online on the Tamilnadu JUG YouTube channel and LinkedIn, 9:00 to 10:00 PM IST (UTC+5:30).":
+    pt: "Como co-host. Online no canal do YouTube e no LinkedIn do Tamilnadu JUG, das 21:00 às 22:00 IST (UTC+5:30)."
+    es: "Como co-host. Online en el canal de YouTube y en LinkedIn del Tamilnadu JUG, de 21:00 a 22:00 IST (UTC+5:30)."
   "Monthly session, online on Google Meet, 8:00 to 9:30 PM WAT (UTC+1).":
     pt: "Sessão mensal, online no Google Meet, das 20:00 às 21:30 WAT (UTC+1)."
     es: "Sesión mensual, online en Google Meet, de 20:00 a 21:30 WAT (UTC+1)."
