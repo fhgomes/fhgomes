@@ -13,7 +13,10 @@
 #   event    event name (required)
 #   title    session title, in English (required)
 #   url      main link: recording, slides or event page (optional)
-#   extra    list of {label, url} for secondary links (optional)
+#   extra    list of {label, url} for secondary links (optional). Without url
+#            it shows as "<label> (coming soon)", e.g. a recording not out yet.
+#            Labels the blog translates: slides, event, event page, mentorship
+#            hub, materials, online, linkedin, recording (a new one stays EN).
 #   format   talk | panel | podcast | live | mentoring (optional)
 #   note     one line shown under the entry (optional)
 #   with     co-hosts / guests (optional)
@@ -44,6 +47,9 @@ speaking:
     country: global
     title: "Conference volunteer"
     url: https://jchampionsconf.com/
+    extra:
+      - label: event
+        url: https://jchampionsconf.com/
     note: "Online, organized by the Java Champions. Four days: Jan 21, 22, 25 and 26, 9:00 to 17:00 EST."
 
   - date: 2026-12-23
@@ -54,6 +60,9 @@ speaking:
     format: live
     with: Pradeep
     url: https://luma.com/urursg6u
+    extra:
+      - label: event
+        url: https://luma.com/urursg6u
     note: "As co-host. Online on the Tamilnadu JUG YouTube channel and LinkedIn, 9:00 to 10:00 PM IST (UTC+5:30)."
 
   - date: 2026-11-28
@@ -63,6 +72,12 @@ speaking:
     title: "Architecting an Application in the AI Era: Hybrid RAG, Trade-offs and Guardrails in Practice"
     format: talk
     url: https://www.jconfperu.com/agenda
+    extra:
+      - label: event
+        url: https://www.jconfperu.com/
+      - label: slides
+        url: https://apps.fhgomes.com/slides/java-rag-2026-peru-jug-en/
+      - label: recording
     note: "2:00 to 2:55 PM Lima time (UTC-5), room Directorio 2."
 
   - date: 2026-11-28
@@ -72,6 +87,12 @@ speaking:
     title: "Goodbye SOAP and JDK 11: Modernizing a 10-Year-Old System with AI, Fast and Safe"
     format: talk
     url: https://www.jconfperu.com/agenda
+    extra:
+      - label: event
+        url: https://www.jconfperu.com/
+      - label: slides
+        url: https://apps.fhgomes.com/slides/goodbye-soap-jdk11-peru-jug-en/
+      - label: recording
     note: "12:00 to 12:55 PM Lima time (UTC-5), room Directorio 1."
 
   - date: 2026-11-21
@@ -84,6 +105,8 @@ speaking:
     extra:
       - label: event
         url: https://luma.com/tctd029o
+      - label: slides
+        url: https://apps.fhgomes.com/slides/java-rag-2026/en/
     note: "Monthly session, online on Google Meet, 8:00 to 9:30 PM WAT (UTC+1)."
 
   - date: 2026-11-11
@@ -94,6 +117,8 @@ speaking:
     format: live
     url: https://www.youtube.com/watch?v=_nj5Rshk_Gg
     extra:
+      - label: event
+        url: https://luma.com/w3b4aca3
       - label: slides
         url: https://apps.fhgomes.com/slides/cyborg-engineer-2027/
       - label: linkedin
@@ -119,6 +144,8 @@ speaking:
     with: Camila Rodrigues
     url: https://devpr.org/
     extra:
+      - label: event
+        url: https://devpr.org/
       - label: slides
         url: https://apps.fhgomes.com/slides/your-code-isnt-enough-devpr-2026/your-code-isnt-enough-devpr-2026.pdf
     note: "Original title (PT): O mercado internacional para devs em 2026: Your Code Isn't Enough."
@@ -131,6 +158,8 @@ speaking:
     format: talk
     url: https://luma.com/aic-sa-10-21
     extra:
+      - label: event
+        url: https://luma.com/aic-sa-10-21
       - label: slides
         url: https://apps.fhgomes.com/slides/ia-segura-2026/ia-segura-2026.pdf
     note: "Original title (PT): Aplicações de IA seguras e eficientes: como blindar seu produto contra alucinações e ataques."
@@ -167,6 +196,9 @@ speaking:
     title: "AI-Driven Recruiting: The Invisible War Between Candidate and Algorithm"
     format: talk
     url: https://thedevconf.com/tdc/2026/sao-paulo/community-lounge
+    extra:
+      - label: event
+        url: https://thedevconf.com/tdc/2026/sao-paulo/community-lounge
 
   - date: 2026-09-05
     event: DevConverge LATAM 2026 (São Paulo, at Nubank)
@@ -176,6 +208,8 @@ speaking:
     format: talk
     url: https://www.devconvergelatam.com/speakers/fernando-h-s-gomes
     extra:
+      - label: event
+        url: https://www.devconvergelatam.com/
       - label: materials
         url: https://blog.fhgomes.com/java-rag/
 
@@ -211,6 +245,9 @@ speaking:
     format: podcast
     with: Luiz Real
     url: https://www.youtube.com/watch?v=BqJY4TrOnk0&t=283s
+    extra:
+      - label: slides
+        url: https://apps.fhgomes.com/slides/prs-that-dont-look-vibe-coded/
 
   - date: 2026-06-25
     event: SouJava Brasília (SouJava Sessions)
@@ -227,6 +264,11 @@ mentoring:
     country: br
     title: "How to Grow Technically Without Sacrificing Your Personal Life in the AI Era"
     url: https://thedevconf.com/tdc/2026/sao-paulo/hub-mentorias
+    extra:
+      - label: mentorship hub
+        url: https://thedevconf.com/tdc/2026/sao-paulo/hub-mentorias
+      - label: event
+        url: https://thedevconf.com/tdc/2026/sao-paulo
 
   - date: 2026-09-05
     event: DevConverge LATAM 2026, Mentoring (Table 1, 15:15)
@@ -234,6 +276,9 @@ mentoring:
     country: br
     title: "Career and the International Market for Devs in 2026"
     url: https://www.devconvergelatam.com/mentorias
+    extra:
+      - label: event
+        url: https://www.devconvergelatam.com/
     note: >-
       Seniority isn't time served, it's how you decide, communicate and influence.
       What actually moves a dev between levels (mid, senior, tech lead, staff) and
@@ -245,6 +290,9 @@ mentoring:
     country: br
     title: "How to Ship Quality Code Written 100% by AI"
     url: https://www.devconvergelatam.com/mentorias
+    extra:
+      - label: event
+        url: https://www.devconvergelatam.com/
     note: >-
       Harness engineering with Spec-Driven Development and Spec-Kit: guides, sensors,
       loops, gates and memory, so the PR review reads "this doesn't look vibe-coded".
@@ -255,6 +303,11 @@ mentoring:
     country: br
     title: "How to Grow Technically Without Sacrificing Your Personal Life in the AI Era"
     url: https://thedevconf.com/tdc/2026/florianopolis/hub-mentorias
+    extra:
+      - label: mentorship hub
+        url: https://thedevconf.com/tdc/2026/florianopolis/hub-mentorias
+      - label: event
+        url: https://thedevconf.com/tdc/2026/florianopolis
 
   - date: 2026-07-23
     event: TDC 2026 Florianópolis, Mentorship Hub
@@ -262,6 +315,11 @@ mentoring:
     country: br
     title: "Career Progression and the International Market for Devs and Tech Leads in 2026"
     url: https://thedevconf.com/tdc/2026/florianopolis/hub-mentorias
+    extra:
+      - label: mentorship hub
+        url: https://thedevconf.com/tdc/2026/florianopolis/hub-mentorias
+      - label: event
+        url: https://thedevconf.com/tdc/2026/florianopolis
 
   - date: 2026-04-24
     event: TDC 2026 Summit AI São Paulo, Mentorship Hub
@@ -269,6 +327,11 @@ mentoring:
     country: br
     title: "How to Progress in Your Career and Lead Technically Without Being Swallowed by the AI Era"
     url: https://thedevconf.com/tdc/2026/summit-sao-paulo/hub-mentorias
+    extra:
+      - label: mentorship hub
+        url: https://thedevconf.com/tdc/2026/summit-sao-paulo/hub-mentorias
+      - label: event
+        url: https://thedevconf.com/tdc/2026/summit-sao-paulo
 
   - date: 2026-04-23
     event: TDC 2026 Summit AI São Paulo, Mentorship Hub
@@ -276,6 +339,11 @@ mentoring:
     country: br
     title: "Senior Career & Mental Health: How to Grow Technically Without Sacrificing Your Personal Life"
     url: https://thedevconf.com/tdc/2026/summit-sao-paulo/hub-mentorias
+    extra:
+      - label: mentorship hub
+        url: https://thedevconf.com/tdc/2026/summit-sao-paulo/hub-mentorias
+      - label: event
+        url: https://thedevconf.com/tdc/2026/summit-sao-paulo
 
 # Translations for the blog's PT/ES toggle (README ignores this map).
 # Key = the EN text exactly as written above (title, note or profile label);

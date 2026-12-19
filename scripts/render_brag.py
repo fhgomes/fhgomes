@@ -62,7 +62,9 @@ def entry(e):
         line += f" w/ {e['with']}"
     line += format_label(e)
     for x in e.get("extra") or []:
-        line += f" · [{x['label']}]({x['url']})"
+        # An extra without url is announced, not linked: "recording (coming soon)".
+        line += (f" · [{x['label']}]({x['url']})" if x.get("url")
+                 else f" · {x['label']} (coming soon)")
     if e.get("note"):
         line += f"\n  <br><sub>{' '.join(e['note'].split())}</sub>"
     return line
