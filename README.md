@@ -51,13 +51,13 @@ I speak at conferences, JUGs, lives and podcasts about Java architecture, system
 
 ### Next Events
 
-* <img src="assets/flags/in.svg" height="11" alt="India" title="India"> **Dec 23, 2026 · Tamilnadu JUG, Global Dev Wednesdays · EN:** [Ask the Heap: Java Compact Object Headers](https://luma.com/urursg6u) w/ Pradeep (live) · [event](https://luma.com/urursg6u)
-  <br><sub>As co-host. Online on the Tamilnadu JUG YouTube channel and LinkedIn, 9:00 to 10:00 PM IST (UTC+5:30).</sub>
 * <img src="assets/flags/global.svg" height="11" alt="Online, international audience" title="Online, international audience"> **Jan 21, 2027 · JChampions Conference 2027 · EN:** [Conference volunteer](https://jchampionsconf.com/) · [event](https://jchampionsconf.com/)
   <br><sub>Online, organized by the Java Champions. Four days: Jan 21, 22, 25 and 26, 9:00 to 17:00 EST.</sub>
 
 ### Talks, Lives & Podcasts
 
+* <img src="assets/flags/in.svg" height="11" alt="India" title="India"> **Dec 23, 2026 · Tamilnadu JUG, Global Dev Wednesdays · EN:** [Ask the Heap: Java Compact Object Headers](https://luma.com/urursg6u) w/ Pradeep (live) · [event](https://luma.com/urursg6u)
+  <br><sub>As co-host. Online on the Tamilnadu JUG YouTube channel and LinkedIn, 9:00 to 10:00 PM IST (UTC+5:30).</sub>
 * <img src="assets/flags/pe.svg" height="11" alt="Peru" title="Peru"> **Nov 28, 2026 · JConf Peru 2026 (Lima) · EN:** [Architecting an Application in the AI Era: Hybrid RAG, Trade-offs and Guardrails in Practice](https://www.jconfperu.com/agenda) · [event](https://www.jconfperu.com/) · [slides](https://apps.fhgomes.com/slides/java-rag-2026-peru-jug-en/) · recording (coming soon)
   <br><sub>2:00 to 2:55 PM Lima time (UTC-5), room Directorio 2.</sub>
 * <img src="assets/flags/pe.svg" height="11" alt="Peru" title="Peru"> **Nov 28, 2026 · JConf Peru 2026 (Lima) · EN:** [Goodbye SOAP and JDK 11: Modernizing a 10-Year-Old System with AI, Fast and Safe](https://www.jconfperu.com/agenda) · [event](https://www.jconfperu.com/) · [slides](https://apps.fhgomes.com/slides/goodbye-soap-jdk11-peru-jug-en/) · recording (coming soon)
