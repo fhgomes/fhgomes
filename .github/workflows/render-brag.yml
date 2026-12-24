@@ -3,10 +3,10 @@ name: Render brag into README
 on:
   push:
     branches: [master]
-    paths: [brag.yml, scripts/render_brag.py]
+    paths: [brag.yml, scripts/render_brag.py, scripts/render_blog.py]
   workflow_dispatch:
   schedule:
-    # daily: past events leave "Next Events" without anyone pushing
+    # daily: past events leave "Next Events" without anyone pushing, and new blog posts enter "Latest Writing"
     - cron: "0 5 * * *"
 
 permissions:
@@ -22,10 +22,11 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml==6.0.2
       - run: python3 scripts/render_brag.py
+      - run: python3 scripts/render_blog.py
       - name: Commit if changed
         run: |
           git diff --quiet README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore: render brag.yml into README"
+          git commit -am "chore: render brag.yml and the blog feed into README"
           git push

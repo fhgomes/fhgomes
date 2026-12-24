@@ -15,6 +15,21 @@ I speak at conferences and community events and mentor developers on career grow
 
 ---
 
+## ✍️ Latest Writing
+
+Articles on payments, high-concurrency systems, security and building with AI agents, from [blog.fhgomes.com](https://blog.fhgomes.com/).
+
+<!-- BLOG:START (generated from the blog feed, do not edit by hand) -->
+* **Dec 21, 2026:** [13 million fans trying to buy the same tickets: what matters in complex, high-concurrency systems](https://blog.fhgomes.com/double-spend-the-timeout-that-charged-twice/)
+* **Dec 19, 2026:** [I tested my agents' memory against one of the most popular on GitHub. I'm not switching](https://blog.fhgomes.com/gbrain-vs-lithos-agent-memory-benchmark/)
+* **Dec 19, 2026:** [My server got invaded. I wasn't hacked. I just forgot to close the doors.](https://blog.fhgomes.com/my-server-got-invaded-postgresql-docker/)
+* **Dec 17, 2026:** [Now my security agents evolve with self-learning. But I don’t blindly trust them](https://blog.fhgomes.com/security-agent-that-learns-from-its-mistakes/)
+* **Nov 19, 2026:** [I don't care about the Java4Shell vulnerability and I'm not worried. Here is how I'm safe](https://blog.fhgomes.com/java4shell-security-loop-with-agents/)
+* **Nov 09, 2026:** [What we do best, we often don't notice. The people around us do.](https://blog.fhgomes.com/what-we-do-best-we-often-dont-notice-the-people-around-us-do/)
+<!-- BLOG:END -->
+
+---
+
 ## 🎤 Public Speaking & Evangelism Highlights
 
 I speak at conferences, JUGs, lives and podcasts about Java architecture, systems in the AI era (hybrid RAG, vector search, guardrails), Spec-Driven Development and harness engineering for AI coding, and career growth for senior developers.
